@@ -10,29 +10,40 @@ h1{
 form {
     background: rgba(0, 0, 0, 0.75);
     padding: 20px;
+    padding-left: 60px;
+    padding-top: 1px;
     border-radius: 4px;
     color: #fff;
-   
     max-width: 400px;       
+    margin-top: 100px;
     width: 400%;
-    margin: 200px auto;
+    margin: 120px auto;
     box-sizing: border-box;
 }
 input{
     width: 80%;
     padding: 10px;
-    margin: 5px 0 20px 0;
-    /* justify-items: center; */
+    margin: 5px 0 20px 0; 
     border: 1px solid white;
     background: transparent;
     color: white;
     font-size: 16px;
+}
+input::placeholder{
+    color: white;
+}
+input:hover{
+    border: 2px solid rgb(255, 255, 255);
 }
 button{
     width: 90%;
     padding: 10px;
     background-color: rgb(234, 19, 19);
     color: white;
+}
+button:hover{
+    background-color: rgb(135, 1, 1);
+    cursor: pointer;
 }
 h2{
     text-align: center;
@@ -44,8 +55,24 @@ h2{
     background-color: rgb(19, 19, 19);
     color: white;
 }
+#button:hover{
+    background-color: rgb(35, 30, 30);
+    cursor: pointer;
+}
 a{
     color: white;
     text-align: center;
     padding: 20px;
+}
+span{
+    color: white;
+    text-align: left;
+}
+#text{
+    font-size: 15px;
+    text-align: left;
+}
+span:hover{
+    text-decoration: underline;
+    cursor: pointer;
 }
