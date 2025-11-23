@@ -110,7 +110,7 @@ span{
 }
 #link{
     font-size: 15px;
-    text-align: left;
+    text-align: start;
     color: rgb(92, 92, 248);
 }
 nav a{
