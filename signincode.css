@@ -1,5 +1,5 @@
 body{
-    background-image: url("ChatGPT Image Nov 20, 2025, 03_46_16 PM.png");
+    background-image: url("image.png");
     background-size: cover;
     background-position: center;
 }
@@ -8,7 +8,8 @@ body{
     left: 30px;
     width: 120px;   
     mix-blend-mode: difference;  
-    opacity: 900%;    
+    opacity: 900%;  
+    text-decoration-thickness: 1000%;  
 }
 .video-background video {
     width: 100%;
